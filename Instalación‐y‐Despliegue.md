@@ -39,7 +39,7 @@ Asegúrese de que las siguientes rutas tengan permisos **775** o **777** vía FT
 * **Lenguaje**: PHP 8.2 o superior.
 * **Límites de PHP**: Se recomienda un `upload_max_filesize` de al menos 2MB para evitar errores al cargar imágenes pesadas.
 
-```
+
 
 ---
 
