@@ -1,66 +1,67 @@
-# 📂 Índice Central de Operaciones - Radar de Facciones
+# 📂 Índice Central de Operaciones - Wiki Táctica
 
-Bienvenido al centro de mando técnico de **militar-roleplayer-web**. Este índice organiza los protocolos y manuales de ingeniería necesarios para la gestión del **War Thunder Soshy's Server**.
+Bienvenido al centro de mando de la documentación de **War Thunder Soshy's Server**. Este índice organiza los 15 manuales operativos y técnicos desarrollados para la gestión integral del radar de facciones.
 
 ---
 
-### 🌐 Espejo de Documentación Profesional
-
-Para una lectura más detallada sobre el código con mapas mentales explicando toda su funcionalidad:
-
-👉 **[VER EN DEEPWIKI](https://deepwiki.com/Tarquitet/militar-roleplayer-web/1-overview)**
+## 🌐 Espejo de Documentación Profesional
+Para una lectura más fluida y una experiencia de navegación optimizada, puedes consultar la versión externa de esta Wiki:
+👉 **[VER EN DEEPWIKI (MIRROR OFICIAL)](https://deepwiki.com/Tarquitet/militar-roleplayer-web/1-overview)**
 
 ---
 
 ## 🛰️ I. Núcleo del Sistema
+*Información fundamental sobre la visión y el despliegue inicial del proyecto.*
 
 | Sección | Descripción | Acceso Directo |
 | :--- | :--- | :--- |
-| **01. Introducción** | Conceptos básicos, roles y visión del proyecto. | [[1. Introducción]] |
-| **03. Instalación** | Configuración de BD y servidores PHP. | [[3. Instalación-y-Despliegue]] |
-| **07. Estética** | Documentación del Framework **Military CSS**. | [[7. Framework-Visual]] |
+| **1. Introducción** | Conceptos básicos, roles y visión general del radar. | [Ir a Introducción](1.-Introducción) |
+| **3. Instalación-y-Despliegue** | Configuración de BD y despliegue en InfinityFree. | [Ir a Guía](3.-Instalación-y-Despliegue) |
+| **7. Framework-Visual** | Documentación del Framework **Military CSS**. | [Ir a Estética](7.-Framework-Visual) |
 
 ---
 
 ## 🕹️ II. Manuales de Mando (Operaciones)
+*Guías detalladas para los distintos niveles de acceso y responsabilidades.*
 
 | Rango | Manual Operativo | Procedimientos |
 | :--- | :--- | :--- |
-| **Alto Mando** | Control total de recursos y Protocolo NUKE. | [[2. Manual-del-Alto-Mando]] |
-| **Mando Operativo** | Gestión de hangares, flotas y estandartes. | [[4. Manual-de-Mando-Operativo]] |
-| **Operaciones** | Guía paso a paso de acciones comunes. | [[9. Procedimientos-Operativos]] |
+| **2. Staff** | Control total de recursos, naciones y NUKE. | [Manual Staff](2.-Manual-del-Alto-Mando) |
+| **4. Líder** | Gestión de estandartes, hangares y flotas. | [Manual Líder](4.-Manual-de-Mando-Operativo) |
+| **9. Operaciones** | Guía paso a paso de acciones comunes. | [Procedimientos](9.-Procedimientos-Operativos) |
 
 ---
 
-## ⚙️ III. Ingeniería y UX
+## ⚙️ III. Ingeniería y Lógica de Datos
+*Documentación profunda sobre el funcionamiento interno y la personalización.*
 
-| Módulo | Propósito | Documentación |
+| Sector | Propósito | Documentación |
 | :--- | :--- | :--- |
-| **Logística** | Funcionamiento de la Tienda y Tiers. | [[5. Lógica-de-Suministros]] |
-| **Configuración** | Personalización de textos y precios. | [[6. Configuración-Táctica]] |
-| **Interfaz** | Uso de botones, modales y navegación. | [[8. Guía-de-Interfaz-y-Navegación]] |
-| **Seguridad** | Protección de sesiones y validación de datos. | [[12. Seguridad-y-Protección-de-Datos]] |
+| **5. Logística** | Funcionamiento de la Tienda y Árbol Tecnológico. | [Lógica de Suministros](5.-Lógica-de-Suministros) |
+| **6. Configuración** | Personalización de textos y precios. | [Configuración Táctica](6.-Configuración-Táctica) |
+| **12. Seguridad** | Protección de sesiones y validación de datos. | [Seguridad y Datos](12.-Seguridad-y-Protección-de-Datos) |
+| **8. Interfaz** | Guía de uso de botones, modales y navegación. | [Guía de Interfaz](8.-Guía-de-Interfaz-y-Navegación) |
 
 ---
 
-## ⚠️ IV. Optimización y Soporte Técnico
+## ⚠️ IV. Optimización y Soporte (Sector Crítico)
+*Limitaciones del entorno y protocolos de mantenimiento.*
 
 | Categoría | Gestión de Errores y Límites | Protocolos |
 | :--- | :--- | :--- |
-| **Multimedia** | Estándares de peso y formato para imágenes. | [[11. Guía-de-Assets-y-Multimedia]] |
-| **Temporadas** | Gestión de BR y reinicios de campaña. | [[13. Gestión-de-Temporadas-y-BR]] |
-| **Soporte** | Preguntas frecuentes y solución de fallos. | [[10. Preguntas-Frecuentes-y-Soporte]] |
-| **Hosting** | Limitaciones de CPU e Inodos (InfinityFree). | [[14. Limitaciones-Técnicas-InfinityFree]] |
-| **Consultas SQL** | Restricciones de peticiones a la BD. | [[15. Límites-de-Peticiones-y-Consultas-SQL]] |
+| **11. Multimedia** | Estándares de peso y formato para imágenes. | [Guía de Assets](11.-Guía-de-Assets-y-Multimedia) |
+| **13. Temporadas** | Gestión de BR y reinicios de campaña. | [Gestión de BR](13.-Gestión-de-Temporadas-y-BR) |
+| **10. Soporte** | Preguntas frecuentes y solución de problemas. | [FAQ y Soporte](10.-Preguntas-Frecuentes-y-Soporte) |
+| **14. Hosting** | Limitaciones de CPU e Inodos en InfinityFree. | [Límites Hosting](14.-Limitaciones-Técnicas-InfinityFree) |
+| **15. SQL** | Restricciones de consultas y peticiones SQL. | [Límites SQL](15.-Límites-de-Peticiones-y-Consultas-SQL) |
 
 ---
 
 ## 🛠️ Especificaciones Técnicas
-
-* **Ingeniero Multimedia:** David Josué Pinto Gómez (**Tarquitet**)
-* **Entorno de Operaciones:** PHP 8.2 + MySQL (PDO)
-* **Identidad Visual:** Military Retro Interface (90s Style)
+* **Desarrollador:** David Josué Pinto Gómez (**Tarquitet**)
+* **Versión del Radar:** 2.0 (Rama Táctica)
+* **Entorno:** PHP 8.2 + MySQL (PDO)
+* **Estética:** Military Retro Interface (90s Style)
 
 ---
-
 _Documentación técnica oficial - Desarrollada para el soporte logístico de War Thunder Soshy's Server._
