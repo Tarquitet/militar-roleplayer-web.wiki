@@ -5,8 +5,8 @@ Bienvenido al centro de mando de la documentación de **War Thunder Soshy's Serv
 ---
 
 ## 🌐 Espejo de Documentación Profesional
-Para una lectura más fluida y una experiencia de navegación optimizada, puedes consultar la versión externa de esta Wiki:
-👉 **[VER EN DEEPWIKI (MIRROR OFICIAL)](https://deepwiki.com/Tarquitet/militar-roleplayer-web/1-overview)**
+Para una lectura más detallada y profundizada en el código:
+**[VER EN DEEPWIKI](https://deepwiki.com/Tarquitet/militar-roleplayer-web/1-overview)**
 
 ---
 
