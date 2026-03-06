@@ -58,7 +58,7 @@ Para una lectura más detallada sobre el código:
 ---
 
 ## 🛠️ Especificaciones Técnicas
-* **Desarrollador:** David Josué Pinto Gómez (**Tarquitet**)
+* **Desarrollador:** **Tarquitet**
 * **Versión del Radar:** 2.0 (Rama Táctica)
 * **Entorno:** PHP 8.2 + MySQL (PDO)
 * **Estética:** Military Retro Interface (90s Style)
